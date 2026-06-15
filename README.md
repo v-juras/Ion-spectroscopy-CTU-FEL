@@ -16,4 +16,4 @@ Consists of 4 functions:
 
 All of the fucntions above have also alternatives crEditSubf, crFindSubf, crGiveSubf, crSpectrumSubf which run the codes for all subfolders in current directory.
 
-Detailed Description of the code is in the file "" (Czech language)
+Detailed Description of the code is in the file "CR software pack documentation EN.pdf"
